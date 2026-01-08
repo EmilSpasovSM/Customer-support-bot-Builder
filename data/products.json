@@ -1,0 +1,62 @@
+[
+  {
+    "id": "headphones-x100",
+    "name": "Auralis Headphones X100",
+    "model": "X100",
+    "category": "Audio",
+    "price_usd": 129.99,
+    "summary": "Closed-back wireless headphones with active noise cancelation and 30h battery.",
+    "features": ["ANC", "Bluetooth 5.3", "30h battery", "USB-C fast charge"],
+    "tags": ["headphones", "wireless", "noise canceling"]
+  },
+  {
+    "id": "headphones-x100-pro",
+    "name": "Auralis Headphones X100 Pro",
+    "model": "X100 Pro",
+    "category": "Audio",
+    "price_usd": 199.0,
+    "summary": "Pro tuning, improved ANC, and multipoint for creators and frequent travelers.",
+    "features": ["Adaptive ANC", "Multipoint", "40h battery", "Hi-Res codec"],
+    "tags": ["headphones", "pro", "wireless", "travel"]
+  },
+  {
+    "id": "speaker-s2",
+    "name": "Auralis Portable Speaker S2",
+    "model": "S2",
+    "category": "Audio",
+    "price_usd": 89.5,
+    "summary": "Water-resistant portable speaker with punchy bass and party-pair stereo.",
+    "features": ["IPX7", "12h battery", "Stereo pairing", "USB-C"],
+    "tags": ["speaker", "portable", "outdoor"]
+  },
+  {
+    "id": "earbuds-e1",
+    "name": "Auralis Earbuds E1",
+    "model": "E1",
+    "category": "Audio",
+    "price_usd": 59.99,
+    "summary": "Compact true wireless earbuds with clear calls and low-latency mode.",
+    "features": ["ENC for calls", "Low latency", "24h with case"],
+    "tags": ["earbuds", "true wireless", "calls"]
+  },
+  {
+    "id": "earbuds-e1-pro",
+    "name": "Auralis Earbuds E1 Pro",
+    "model": "E1 Pro",
+    "category": "Audio",
+    "price_usd": 99.0,
+    "summary": "Pro model with hybrid ANC and transparency for commuting and office.",
+    "features": ["Hybrid ANC", "Transparency", "36h with case", "Wireless charging"],
+    "tags": ["earbuds", "pro", "anc"]
+  },
+  {
+    "id": "mic-m50",
+    "name": "Auralis USB Microphone M50",
+    "model": "M50",
+    "category": "Creator",
+    "price_usd": 149.0,
+    "summary": "USB condenser mic with gain knob and cardioid pattern for streaming.",
+    "features": ["Cardioid", "Zero-latency monitoring", "USB-C"],
+    "tags": ["microphone", "streaming", "podcast"]
+  }
+]
